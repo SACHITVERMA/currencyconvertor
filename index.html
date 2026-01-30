@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Convertor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+        <h1 style="color:#ffca3a;">Currency Convertor</h1>
+       
+            <input type="number" class="amount" placeholder="Enter amount" />
+            <div class="dropdown">
+                <div class="from">
+                    <p style="font-size: 2rem;">FROM</p>
+                    <div class="select-container">
+               <img src="https://flagsapi.com/US/flat/64.png" class="flag-img">
+            <select name="from">
+                <option value="USD" selected >USD</option>
+                <option value="EUR">EUR</option>
+                <option value="GBP">GBP</option>
+                <option value="INR">INR</option>
+            </select>
+            </div>
+    
+        </div>
+            <i class="fa-solid fa-right-left"></i>
+            <div class="to">
+                <p style="font-size: 2rem;">TO</p>
+                <div  class="select-container">
+             <img src="https://flagsapi.com/IN/flat/64.png">           
+              <select name="to">
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+                <option value="GBP">GBP</option>
+                <option value="INR" selected>INR</option>
+            </select>
+             </div>
+             </div>
+            </div>
+            
+            <p class="result">USD=INR</p>
+            <button >Convert</button>
+        
+        </div>
+    <script src="codes.js"></script>
+         
+    <script src="app.js"></script>
+</body>
+</html>

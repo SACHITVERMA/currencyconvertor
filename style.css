@@ -1,0 +1,122 @@
+body{
+    margin:0;
+    padding:0;
+    background-color: #caffbf;
+    font-family: Arial, sans-serif;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    height:70vh;
+    width:500px;
+    margin: 25vh auto;
+    margin-top:10vh;
+    padding: 20px;
+    border: 1px solid#ccc;
+    border-radius: 50px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color: #8ac926;
+   
+}
+h1{ font-size:3rem;
+    text-align: center;
+    margin-top:0;
+    margin-bottom: 20px;
+    color: #ffca3a;
+}
+input{
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+.dropdown{
+  height:30%;
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    align-content: center;
+
+}
+.dropdown i{
+    font-size: 3rem;
+  margin-top: 4rem;
+}
+.select-container img{
+    max-width:4rem;
+
+}
+.select-container select{
+    font-size: 2rem;
+
+width:auto;
+}
+.select-container{
+     display: flex;
+  justify-content: center;
+  align-items: center;
+
+ border-radius: 1px solid rgb(238, 235, 235);
+
+}
+ .result{
+     margin-left:35%; 
+    margin-top:50px;; 
+     width: 8.9rem;
+  height: 5rem;
+  text-align:center;
+font-size:2rem;  
+
+}
+.container button {
+   margin-left:35%;
+    background-color:#1982c4;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 40px;
+    cursor: pointer; */
+}
+
+@media (max-width:700px){
+    .container{
+        width:auto;}
+    }
+    /* .container{
+        width:80%;
+        height:40vh;
+        margin: 10vh auto;
+        background-color: aliceblue;
+    }
+    h1{
+        font-size:2rem;
+    }
+    input{
+        width: 80%;
+        font-size: 14px;
+    }
+    .dropdown i{
+        font-size: 2rem;
+      margin-top: 3rem;
+    }
+    .select-container img{
+        max-width:3rem;
+    
+    }
+    .select-container select{
+        font-size: 1.5rem;
+    
+    width:auto;
+    }
+    .result{
+        font-size:1.5rem;
+        margin-top:30px;
+        }
+    .container button{
+       margin-left:25%;
+        font-size: 30px;
+    }
+} */
